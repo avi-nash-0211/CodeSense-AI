@@ -87,4 +87,4 @@ This project is currently under active development. Features are being implement
 
 ## Author
 
-Developed by Avinash.
+Developed by Avinash Madkatte.
